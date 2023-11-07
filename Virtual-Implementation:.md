@@ -11,7 +11,8 @@ Circuit Diagram:
 
 
 3. SUBSYSTEM 3: STORAGE SYSTEM
-![image](https://github.com/A-Division-2023-24-Odd/Repo-02/assets/145539428/0bd3e8e7-611a-4a08-8346-dc5208fe257a)
+![image](https://github.com/A-Division-2023-24-Odd/Repo-02/assets/145539428/5f991ac8-4019-4110-a4b8-4bfce0cc2f8b)
+
 
 
 4.SUBSYSTEM 4: DISPOSAL SYSTEM
