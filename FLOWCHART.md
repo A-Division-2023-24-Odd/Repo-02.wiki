@@ -8,3 +8,11 @@
 
 2. INDICATION SUBSYSTEM
 
+![image](https://github.com/A-Division-2023-24-Odd/Repo-02/assets/147051677/4c9bd0c7-1b95-48d0-bd0a-56f3453d11be)
+
+
+4. DISPOSAL SUBSYSTEM
+
+![image](https://github.com/A-Division-2023-24-Odd/Repo-02/assets/147051677/8ab1ea63-ac34-4095-8243-6fea08de9a9f)
+
+
