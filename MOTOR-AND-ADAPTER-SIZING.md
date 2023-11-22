@@ -55,7 +55,7 @@ Therefore,the size of DC mlotor required is 60 rpm.
 <img width="521" alt="image" src="https://github.com/A-Division-2023-24-Odd/Repo-02/assets/146001586/47ec5cd6-c854-48b4-965f-5e64532c0166">
 
 
- We requirw 2 DC motor 
+ We require 2 DC motor 
  therefore, 300*2 = 600mA @ 12V
  (100+80+2+30)ma = 212mA @ 5V
  Safety factor = 1.2
