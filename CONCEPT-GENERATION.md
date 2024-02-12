@@ -7,7 +7,8 @@
 
 ![image](https://github.com/A-Division-2023-24-Odd/Repo-02/assets/145539428/caeae47a-ed71-41c4-9fcb-89895b9bd17c)
 
- 4.3 MORPHOLOGICAL CHART
+4.3 MORPHOLOGICAL CHART
+
 ![image](https://github.com/A-Division-2023-24-Odd/Repo-02/assets/145539428/5035aa46-3cc0-4c1e-bb7d-463b9f8d176c)
 
  4.4 GENERATED CONCEPTS
