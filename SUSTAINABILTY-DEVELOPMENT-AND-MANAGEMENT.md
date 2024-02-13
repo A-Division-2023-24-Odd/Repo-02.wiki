@@ -56,4 +56,4 @@ Embodied energy: Sum of all energies required to produce goods or services. The 
 ||||||||||||||
 |06|Hinges||||||||||||
 |1|3 inches|0.05|0.03|0.01|-|0.000024|0.186|2|0.000048|0.372|38.8|14.4336|
-### Total embodied energy is = 2269.09948 KJ/Kg
+### Total embodied energy is = 108.4731 KJ/Kg
